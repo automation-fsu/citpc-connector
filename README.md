@@ -2,6 +2,9 @@
 
 A Python application to automate the tedious process of logging into the campus Wi-Fi. Instead of manually navigating to the login page and entering credentials every time you connect, this program automates the entire process with a single click.
 
+If you just want the mobile app, you can use the following link:
+-   **Mobile App:** The original mobile application was built using Kivy and provided the same seamless login experience on a smartphone. Link for Mobile app ->https://drive.google.com/file/d/1ObPaYTTq0AWcloaFy0C7VskUTUN5O00D/view?usp=drive_link
+
 ## Inspiration and Motivation 💡
 
 Every time a student connects to the campus Wi-Fi, they are redirected to a login page to enter their username and password. This repetitive task can be cumbersome, especially when dealing with frequent disconnections. I built this application to bypass this tedious workflow, making the login process seamless and efficient.
